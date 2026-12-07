@@ -1,6 +1,6 @@
 # Junior Analyst: Malware Analysis, Forensics and Detection
 
-Hands-on malware analysis, memory forensics and incident response work by **Deshunn Jackson**. All analysis was done in a dedicated home analysis lab (FLARE-VM, REMnux, pfSense); see [SOCHomeLAB](https://github.com/DJackson-BlueTeam/SOCHomeLAB).
+Hands-on malware analysis, memory forensics and incident response write-ups. All analysis was done in a dedicated home analysis lab (FLARE-VM, REMnux, pfSense); see [SOCHomeLAB](https://github.com/DJackson-BlueTeam/SOCHomeLAB).
 
 ## Skills shown
 
